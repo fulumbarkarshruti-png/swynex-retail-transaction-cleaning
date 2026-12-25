@@ -1,0 +1,6 @@
+Issue,Records_Found,Action
+Exact duplicate rows,25,Removed exact duplicate rows
+Repeated order IDs,50,Flagged for investigation
+Invalid dates,12,Excluded from clean CSV
+Missing or invalid unit_price,10,Excluded from clean CSV
+Missing or invalid unit_cost,0,Excluded from clean CSV

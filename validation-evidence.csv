@@ -1,0 +1,4 @@
+Test,Expected,Observed,Status
+Invalid dates,Zero invalid dates,0,PASS
+Missing unit prices,Zero missing prices,0,PASS
+Exact duplicate rows,Zero exact duplicates,0,PASS
